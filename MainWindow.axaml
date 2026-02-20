@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Daproma.MainWindow"
+        Width="960"
+        Height="540"
+        MinWidth="640"
+        MinHeight="360"
+        Title="Daproma">
+  <Border Padding="24">
+    <StackPanel HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Spacing="12">
+      <TextBlock Text="Avalonia Project Ready"
+                 FontSize="28"
+                 FontWeight="SemiBold"
+                 HorizontalAlignment="Center" />
+      <TextBlock Text="You can start building the app from MainWindow.axaml."
+                 FontSize="15"
+                 HorizontalAlignment="Center" />
+    </StackPanel>
+  </Border>
+</Window>
